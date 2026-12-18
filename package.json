@@ -1,0 +1,56 @@
+{
+  "name": "@skalpgg/sdk",
+  "version": "2.7.0",
+  "description": "Official Skalp SDK for Node.js and edge runtimes: checkout, subscriptions, catalog and key stock, webhooks and license verification.",
+  "license": "MIT",
+  "homepage": "https://skalp.gg/docs/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skalpgg/skalp-node.git"
+  },
+  "bugs": {
+    "url": "https://skalp.gg/contact"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "skalp",
+    "payments",
+    "checkout",
+    "subscriptions",
+    "webhooks",
+    "licensing",
+    "sdk"
+  ],
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc && tsc --module commonjs --moduleResolution bundler --outDir dist/cjs && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

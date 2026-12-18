@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.skalpgg/skalp",
+  "title": "Skalp",
+  "description": "Run a Skalp store from your AI agent: products, orders, coupons, subscriptions and license keys.",
+  "websiteUrl": "https://skalp.gg/blog/zapier-make-n8n-mcp/",
+  "repository": {
+    "url": "https://github.com/skalpgg/skalp-node",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.skalp.gg/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Skalp API key (sk_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
