@@ -10,6 +10,10 @@ npm install @skalpgg/sdk
 
 Runs on Node 20+, Bun, Deno, Vercel Edge and Cloudflare Workers. No dependencies; ships ESM, CommonJS and types.
 
+## Game servers
+
+Skalp also runs stores for FiveM, Minecraft and Rust servers. Our server plugins deliver each purchase in game, and `skalp.gameCatalog.get(game)` lists what your servers report. Want Skalp on another game? Write to us at https://skalp.gg/contact.
+
 ## 2.7.0
 
 `checkout.create` takes `country`, a two-letter code such as `'DE'`. The hosted page opens with that country selected, and the buyer can still change it. `currency` also takes `'GBP'`, `'CAD'`, `'AUD'`, `'CHF'`, `'DKK'`, `'SEK'` and `'NOK'`. Every object has `livemode`, which is `false` for data from a test mode key.
