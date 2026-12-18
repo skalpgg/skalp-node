@@ -100,7 +100,7 @@ import type {
 
 export type * from './types.js'
 
-export const VERSION = '2.7.0'
+export const VERSION = '2.7.1'
 
 const SIGNATURE_HEADER = 'skalp-signature'
 const SIGNATURE_TOLERANCE_SECONDS = 300

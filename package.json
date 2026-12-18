@@ -1,6 +1,6 @@
 {
   "name": "@skalpgg/sdk",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "description": "Official Skalp SDK for Node.js and edge runtimes: checkout, subscriptions, catalog and key stock, webhooks and license verification.",
   "license": "MIT",
   "homepage": "https://skalp.gg/docs/sdk",
